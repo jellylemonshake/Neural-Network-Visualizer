@@ -1,0 +1,785 @@
+{
+  "version": 2,
+  "dtype": "float16",
+  "weights": {
+    "storage": "per_snapshot_files",
+    "format": "layer_array_v1",
+    "precision": "float16"
+  },
+  "network": {
+    "architecture": [
+      784,
+      256,
+      128,
+      10
+    ],
+    "layers": [
+      {
+        "layer_index": 0,
+        "type": "dense",
+        "name": "dense_0",
+        "activation": "relu",
+        "weight_shape": [
+          256,
+          784
+        ],
+        "bias_shape": [
+          256
+        ]
+      },
+      {
+        "layer_index": 1,
+        "type": "dense",
+        "name": "dense_1",
+        "activation": "relu",
+        "weight_shape": [
+          128,
+          256
+        ],
+        "bias_shape": [
+          128
+        ]
+      },
+      {
+        "layer_index": 2,
+        "type": "dense",
+        "name": "dense_2",
+        "activation": "linear",
+        "weight_shape": [
+          10,
+          128
+        ],
+        "bias_shape": [
+          10
+        ]
+      }
+    ],
+    "input_dim": 784,
+    "output_dim": 10,
+    "normalization": {
+      "mean": 0.1307,
+      "std": 0.3081
+    }
+  },
+  "timeline": [
+    {
+      "id": "initial",
+      "order": 0,
+      "label": "Initial weights",
+      "kind": "initial",
+      "target_images": 0,
+      "images_seen": 0,
+      "batches_seen": 0,
+      "dataset_passes": 0.0,
+      "description": "0 images processed (random initialisation)",
+      "metrics": {
+        "test_accuracy": 0.0844
+      },
+      "weights": {
+        "path": "my_custom_model/000_initial.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "approx_50",
+      "order": 1,
+      "label": "\u224850 images",
+      "kind": "approx",
+      "target_images": 50,
+      "images_seen": 512,
+      "batches_seen": 1,
+      "dataset_passes": 0.008533333333333334,
+      "description": "512 images processed \u2022 1 batches \u2022 0.01\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.5285,
+        "avg_training_loss": 2.308865547180176
+      },
+      "weights": {
+        "path": "my_custom_model/001_approx-50.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "approx_120",
+      "order": 2,
+      "label": "\u2248120 images",
+      "kind": "approx",
+      "target_images": 120,
+      "images_seen": 512,
+      "batches_seen": 1,
+      "dataset_passes": 0.008533333333333334,
+      "description": "512 images processed \u2022 1 batches \u2022 0.01\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.5285,
+        "avg_training_loss": 2.308865547180176
+      },
+      "weights": {
+        "path": "my_custom_model/002_approx-120.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "approx_250",
+      "order": 3,
+      "label": "\u2248250 images",
+      "kind": "approx",
+      "target_images": 250,
+      "images_seen": 512,
+      "batches_seen": 1,
+      "dataset_passes": 0.008533333333333334,
+      "description": "512 images processed \u2022 1 batches \u2022 0.01\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.5285,
+        "avg_training_loss": 2.308865547180176
+      },
+      "weights": {
+        "path": "my_custom_model/003_approx-250.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "approx_500",
+      "order": 4,
+      "label": "\u2248500 images",
+      "kind": "approx",
+      "target_images": 500,
+      "images_seen": 512,
+      "batches_seen": 1,
+      "dataset_passes": 0.008533333333333334,
+      "description": "512 images processed \u2022 1 batches \u2022 0.01\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.5285,
+        "avg_training_loss": 2.308865547180176
+      },
+      "weights": {
+        "path": "my_custom_model/004_approx-500.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "approx_1k",
+      "order": 5,
+      "label": "\u22481k images",
+      "kind": "approx",
+      "target_images": 1000,
+      "images_seen": 1024,
+      "batches_seen": 2,
+      "dataset_passes": 0.017066666666666667,
+      "description": "1,024 images processed \u2022 2 batches \u2022 0.02\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.6142,
+        "avg_training_loss": 2.253027558326721
+      },
+      "weights": {
+        "path": "my_custom_model/005_approx-1k.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "approx_2k",
+      "order": 6,
+      "label": "\u22482k images",
+      "kind": "approx",
+      "target_images": 2000,
+      "images_seen": 2048,
+      "batches_seen": 4,
+      "dataset_passes": 0.034133333333333335,
+      "description": "2,048 images processed \u2022 4 batches \u2022 0.03\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.6728,
+        "avg_training_loss": 2.127505451440811
+      },
+      "weights": {
+        "path": "my_custom_model/006_approx-2k.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "approx_3_5k",
+      "order": 7,
+      "label": "\u22483.5k images",
+      "kind": "approx",
+      "target_images": 3500,
+      "images_seen": 3584,
+      "batches_seen": 7,
+      "dataset_passes": 0.05973333333333333,
+      "description": "3,584 images processed \u2022 7 batches \u2022 0.06\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.7292,
+        "avg_training_loss": 1.898493426186698
+      },
+      "weights": {
+        "path": "my_custom_model/007_approx-3-5k.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "approx_5_8k",
+      "order": 8,
+      "label": "\u22485.8k images",
+      "kind": "approx",
+      "target_images": 5800,
+      "images_seen": 6144,
+      "batches_seen": 12,
+      "dataset_passes": 0.1024,
+      "description": "6,144 images processed \u2022 12 batches \u2022 0.10\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.8412,
+        "avg_training_loss": 1.5340316742658615
+      },
+      "weights": {
+        "path": "my_custom_model/008_approx-5-8k.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "approx_8_7k",
+      "order": 9,
+      "label": "\u22488.7k images",
+      "kind": "approx",
+      "target_images": 8700,
+      "images_seen": 8704,
+      "batches_seen": 17,
+      "dataset_passes": 0.14506666666666668,
+      "description": "8,704 images processed \u2022 17 batches \u2022 0.15\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.8497,
+        "avg_training_loss": 1.264872414224288
+      },
+      "weights": {
+        "path": "my_custom_model/009_approx-8-7k.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "approx_13k",
+      "order": 10,
+      "label": "\u224813k images",
+      "kind": "approx",
+      "target_images": 13000,
+      "images_seen": 13312,
+      "batches_seen": 26,
+      "dataset_passes": 0.22186666666666666,
+      "description": "13,312 images processed \u2022 26 batches \u2022 0.22\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.882,
+        "avg_training_loss": 0.9897297471761703
+      },
+      "weights": {
+        "path": "my_custom_model/010_approx-13k.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "approx_19_5k",
+      "order": 11,
+      "label": "\u224819.5k images",
+      "kind": "approx",
+      "target_images": 19500,
+      "images_seen": 19968,
+      "batches_seen": 39,
+      "dataset_passes": 0.3328,
+      "description": "19,968 images processed \u2022 39 batches \u2022 0.33\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.8999,
+        "avg_training_loss": 0.787009725968043
+      },
+      "weights": {
+        "path": "my_custom_model/011_approx-19-5k.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "approx_28_5k",
+      "order": 12,
+      "label": "\u224828.5k images",
+      "kind": "approx",
+      "target_images": 28500,
+      "images_seen": 28672,
+      "batches_seen": 56,
+      "dataset_passes": 0.47786666666666666,
+      "description": "28,672 images processed \u2022 56 batches \u2022 0.48\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.9118,
+        "avg_training_loss": 0.6477353945374489
+      },
+      "weights": {
+        "path": "my_custom_model/012_approx-28-5k.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "approx_40k",
+      "order": 13,
+      "label": "\u224840k images",
+      "kind": "approx",
+      "target_images": 40000,
+      "images_seen": 40448,
+      "batches_seen": 79,
+      "dataset_passes": 0.6741333333333334,
+      "description": "40,448 images processed \u2022 79 batches \u2022 0.67\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.9284,
+        "avg_training_loss": 0.5434075505295887
+      },
+      "weights": {
+        "path": "my_custom_model/013_approx-40k.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "dataset_1x",
+      "order": 14,
+      "label": "1\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 60000,
+      "images_seen": 60000,
+      "batches_seen": 118,
+      "dataset_passes": 1.0,
+      "description": "60,000 images \u2022 1\u00d7 dataset \u2022 118 batches",
+      "metrics": {
+        "test_accuracy": 0.9367,
+        "avg_training_loss": 0.4444690717617671
+      },
+      "weights": {
+        "path": "my_custom_model/014_dataset-1x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 1.0
+    },
+    {
+      "id": "approx_80k",
+      "order": 15,
+      "label": "\u224880k images",
+      "kind": "approx",
+      "target_images": 80000,
+      "images_seen": 80480,
+      "batches_seen": 158,
+      "dataset_passes": 1.3413333333333333,
+      "description": "80,480 images processed \u2022 158 batches \u2022 1.34\u00d7 dataset",
+      "metrics": {
+        "test_accuracy": 0.9492,
+        "avg_training_loss": 0.3799635681847692
+      },
+      "weights": {
+        "path": "my_custom_model/015_approx-80k.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      }
+    },
+    {
+      "id": "dataset_1_5x",
+      "order": 16,
+      "label": "1.5\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 90000,
+      "images_seen": 90208,
+      "batches_seen": 177,
+      "dataset_passes": 1.5034666666666667,
+      "description": "90,208 images \u2022 1.5\u00d7 dataset \u2022 177 batches",
+      "metrics": {
+        "test_accuracy": 0.9507,
+        "avg_training_loss": 0.3576767546471318
+      },
+      "weights": {
+        "path": "my_custom_model/016_dataset-1-5x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 1.5
+    },
+    {
+      "id": "dataset_2x",
+      "order": 17,
+      "label": "2\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 120000,
+      "images_seen": 120000,
+      "batches_seen": 236,
+      "dataset_passes": 2.0,
+      "description": "120,000 images \u2022 2\u00d7 dataset \u2022 236 batches",
+      "metrics": {
+        "test_accuracy": 0.9587,
+        "avg_training_loss": 0.30648446202278135
+      },
+      "weights": {
+        "path": "my_custom_model/017_dataset-2x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 2.0
+    },
+    {
+      "id": "dataset_2_5x",
+      "order": 18,
+      "label": "2.5\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 150000,
+      "images_seen": 150208,
+      "batches_seen": 295,
+      "dataset_passes": 2.5034666666666667,
+      "description": "150,208 images \u2022 2.5\u00d7 dataset \u2022 295 batches",
+      "metrics": {
+        "test_accuracy": 0.9659,
+        "avg_training_loss": 0.2684406657319502
+      },
+      "weights": {
+        "path": "my_custom_model/018_dataset-2-5x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 2.5
+    },
+    {
+      "id": "dataset_3x",
+      "order": 19,
+      "label": "3\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 180000,
+      "images_seen": 180000,
+      "batches_seen": 354,
+      "dataset_passes": 3.0,
+      "description": "180,000 images \u2022 3\u00d7 dataset \u2022 354 batches",
+      "metrics": {
+        "test_accuracy": 0.9657,
+        "avg_training_loss": 0.24143177519771788
+      },
+      "weights": {
+        "path": "my_custom_model/019_dataset-3x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 3.0
+    },
+    {
+      "id": "dataset_4x",
+      "order": 20,
+      "label": "4\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 240000,
+      "images_seen": 240000,
+      "batches_seen": 472,
+      "dataset_passes": 4.0,
+      "description": "240,000 images \u2022 4\u00d7 dataset \u2022 472 batches",
+      "metrics": {
+        "test_accuracy": 0.9756,
+        "avg_training_loss": 0.20158158392012118
+      },
+      "weights": {
+        "path": "my_custom_model/020_dataset-4x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 4.0
+    },
+    {
+      "id": "dataset_5x",
+      "order": 21,
+      "label": "5\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 300000,
+      "images_seen": 300000,
+      "batches_seen": 590,
+      "dataset_passes": 5.0,
+      "description": "300,000 images \u2022 5\u00d7 dataset \u2022 590 batches",
+      "metrics": {
+        "test_accuracy": 0.9738,
+        "avg_training_loss": 0.1738185825987657
+      },
+      "weights": {
+        "path": "my_custom_model/021_dataset-5x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 5.0
+    },
+    {
+      "id": "dataset_6_5x",
+      "order": 22,
+      "label": "6.5\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 390000,
+      "images_seen": 390208,
+      "batches_seen": 767,
+      "dataset_passes": 6.503466666666666,
+      "description": "390,208 images \u2022 6.5\u00d7 dataset \u2022 767 batches",
+      "metrics": {
+        "test_accuracy": 0.978,
+        "avg_training_loss": 0.14426037221804824
+      },
+      "weights": {
+        "path": "my_custom_model/022_dataset-6-5x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 6.5
+    },
+    {
+      "id": "dataset_8_5x",
+      "order": 23,
+      "label": "8.5\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 510000,
+      "images_seen": 510208,
+      "batches_seen": 1003,
+      "dataset_passes": 8.503466666666666,
+      "description": "510,208 images \u2022 8.5\u00d7 dataset \u2022 1,003 batches",
+      "metrics": {
+        "test_accuracy": 0.9802,
+        "avg_training_loss": 0.11765359825785499
+      },
+      "weights": {
+        "path": "my_custom_model/023_dataset-8-5x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 8.5
+    },
+    {
+      "id": "dataset_10x",
+      "order": 24,
+      "label": "10\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 600000,
+      "images_seen": 600000,
+      "batches_seen": 1180,
+      "dataset_passes": 10.0,
+      "description": "600,000 images \u2022 10\u00d7 dataset \u2022 1,180 batches",
+      "metrics": {
+        "test_accuracy": 0.9762,
+        "avg_training_loss": 0.10331361965904633
+      },
+      "weights": {
+        "path": "my_custom_model/024_dataset-10x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 10.0
+    },
+    {
+      "id": "dataset_12_5x",
+      "order": 25,
+      "label": "12.5\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 750000,
+      "images_seen": 750208,
+      "batches_seen": 1475,
+      "dataset_passes": 12.503466666666666,
+      "description": "750,208 images \u2022 12.5\u00d7 dataset \u2022 1,475 batches",
+      "metrics": {
+        "test_accuracy": 0.9753,
+        "avg_training_loss": 0.08589501543098613
+      },
+      "weights": {
+        "path": "my_custom_model/025_dataset-12-5x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 12.5
+    },
+    {
+      "id": "dataset_15x",
+      "order": 26,
+      "label": "15\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 900000,
+      "images_seen": 900000,
+      "batches_seen": 1770,
+      "dataset_passes": 15.0,
+      "description": "900,000 images \u2022 15\u00d7 dataset \u2022 1,770 batches",
+      "metrics": {
+        "test_accuracy": 0.9792,
+        "avg_training_loss": 0.07312674873534177
+      },
+      "weights": {
+        "path": "my_custom_model/026_dataset-15x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 15.0
+    },
+    {
+      "id": "dataset_17_5x",
+      "order": 27,
+      "label": "17.5\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 1050000,
+      "images_seen": 1050208,
+      "batches_seen": 2065,
+      "dataset_passes": 17.503466666666668,
+      "description": "1,050,208 images \u2022 17.5\u00d7 dataset \u2022 2,065 batches",
+      "metrics": {
+        "test_accuracy": 0.9801,
+        "avg_training_loss": 0.06321370601067347
+      },
+      "weights": {
+        "path": "my_custom_model/027_dataset-17-5x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 17.5
+    },
+    {
+      "id": "dataset_20x",
+      "order": 28,
+      "label": "20\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 1200000,
+      "images_seen": 1200000,
+      "batches_seen": 2360,
+      "dataset_passes": 20.0,
+      "description": "1,200,000 images \u2022 20\u00d7 dataset \u2022 2,360 batches",
+      "metrics": {
+        "test_accuracy": 0.9818,
+        "avg_training_loss": 0.05561903959685005
+      },
+      "weights": {
+        "path": "my_custom_model/028_dataset-20x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 20.0
+    },
+    {
+      "id": "dataset_25x",
+      "order": 29,
+      "label": "25\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 1500000,
+      "images_seen": 1500000,
+      "batches_seen": 2950,
+      "dataset_passes": 25.0,
+      "description": "1,500,000 images \u2022 25\u00d7 dataset \u2022 2,950 batches",
+      "metrics": {
+        "test_accuracy": 0.9794,
+        "avg_training_loss": 0.046620859785607704
+      },
+      "weights": {
+        "path": "my_custom_model/029_dataset-25x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 25.0
+    },
+    {
+      "id": "dataset_30x",
+      "order": 30,
+      "label": "30\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 1800000,
+      "images_seen": 1800000,
+      "batches_seen": 3540,
+      "dataset_passes": 30.0,
+      "description": "1,800,000 images \u2022 30\u00d7 dataset \u2022 3,540 batches",
+      "metrics": {
+        "test_accuracy": 0.9823,
+        "avg_training_loss": 0.03942763960697533
+      },
+      "weights": {
+        "path": "my_custom_model/030_dataset-30x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 30.0
+    },
+    {
+      "id": "dataset_35x",
+      "order": 31,
+      "label": "35\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 2100000,
+      "images_seen": 2100000,
+      "batches_seen": 4130,
+      "dataset_passes": 35.0,
+      "description": "2,100,000 images \u2022 35\u00d7 dataset \u2022 4,130 batches",
+      "metrics": {
+        "test_accuracy": 0.9831,
+        "avg_training_loss": 0.03383316124872704
+      },
+      "weights": {
+        "path": "my_custom_model/031_dataset-35x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 35.0
+    },
+    {
+      "id": "dataset_40x",
+      "order": 32,
+      "label": "40\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 2400000,
+      "images_seen": 2400000,
+      "batches_seen": 4720,
+      "dataset_passes": 40.0,
+      "description": "2,400,000 images \u2022 40\u00d7 dataset \u2022 4,720 batches",
+      "metrics": {
+        "test_accuracy": 0.9831,
+        "avg_training_loss": 0.02961155704650288
+      },
+      "weights": {
+        "path": "my_custom_model/032_dataset-40x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 40.0
+    },
+    {
+      "id": "dataset_45x",
+      "order": 33,
+      "label": "45\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 2700000,
+      "images_seen": 2700000,
+      "batches_seen": 5310,
+      "dataset_passes": 45.0,
+      "description": "2,700,000 images \u2022 45\u00d7 dataset \u2022 5,310 batches",
+      "metrics": {
+        "test_accuracy": 0.9829,
+        "avg_training_loss": 0.02632616430137926
+      },
+      "weights": {
+        "path": "my_custom_model/033_dataset-45x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 45.0
+    },
+    {
+      "id": "dataset_50x",
+      "order": 34,
+      "label": "50\u00d7 dataset",
+      "kind": "dataset_multiple",
+      "target_images": 3000000,
+      "images_seen": 3000000,
+      "batches_seen": 5900,
+      "dataset_passes": 50.0,
+      "description": "3,000,000 images \u2022 50\u00d7 dataset \u2022 5,900 batches",
+      "metrics": {
+        "test_accuracy": 0.983,
+        "avg_training_loss": 0.023696786393561167
+      },
+      "weights": {
+        "path": "my_custom_model/034_dataset-50x.json",
+        "dtype": "float16",
+        "format": "layer_array_v1"
+      },
+      "dataset_multiple": 50.0
+    }
+  ]
+}
