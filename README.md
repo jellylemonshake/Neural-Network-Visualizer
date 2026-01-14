@@ -1,5 +1,8 @@
 # Neural Network Visualizer
 
+<img width="2879" height="1535" alt="image" src="https://github.com/user-attachments/assets/23a9e440-4178-4a0e-8f0f-9a45cae187d5" />
+
+
 Interactive web visualisation for a compact multi-layer perceptron trained on the MNIST handwritten digit dataset.
 
 
